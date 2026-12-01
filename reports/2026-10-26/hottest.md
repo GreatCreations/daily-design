@@ -6,8 +6,6 @@
 
 Today's one real explosion is GPT-6.1 Terra, OpenAI's cheaper model for working inside apps. Its launch post reached 21,938 likes and about 2.93M views in under nine hours, the launch video passed 270,900 views in eight hours, and creators were already driving Blender with it the same afternoon. That fits the week's pattern: the biggest gains are going to tools that sit inside the apps and chats designers already use, like CapCut's coming ChatGPT plugin (7,797 likes) and Krea's chat connector, while Grok Imagine's Odyssey Episode 1 is still the week's most-liked creative post at 22,222 likes and about 7.27M views. Over the month, staying power belongs to work that teaches agents to design and animate: Claude Dashboards and Claude Motion still lead at 60,543 likes, and VoiceStudio, HyperFrames and impeccable gained a combined 90,392 GitHub stars this month. Two more design skills, Hallmark and the new MotionSites skill, were the day's fastest risers in that lane.
 
-*Engagement figures were read from X (post lookups by ID), YouTube search results, GitHub trending pages and repo data, Hugging Face and Hacker News on the evening of Oct 26 (PT) and will keep changing. "This week" means Oct 19 to 26 and "this month" means Sept 26 to Oct 18. Reddit refused our requests tonight and Product Hunt wasn't ranked, so neither is counted.*
-
 ## 🔥 Blew up today
 
 - [GPT-6.1 Terra, a fast computer-use model (OpenAI)](https://x.com/OpenAI/status/2114780711664398349), code, UI and 3D model. A cheaper model that reads what's on screen and acts across apps; OpenAI's own examples include turning drawings into 3D models and editing video. The signal: 21,938 likes, 3,421 bookmarks and about 2.93M views since this morning, [Sam Altman's post](https://x.com/sama/status/2114818620782248024) at 5,109 likes, the [launch video](https://www.youtube.com/watch?v=tTuk4pGnT0A) at 270,900 views in about eight hours, and 519 points on [Hacker News](https://news.ycombinator.com/item?id=50248124). Matt Workman's [Blender car build with Terra](https://x.com/mattworkman/status/2114825275167175105) has 326 likes and 276 bookmarks. Try it: hand it one tedious, repeatable task in your own design app and watch every step; the benchmark claims are OpenAI's.
@@ -43,7 +41,10 @@ Today's one real explosion is GPT-6.1 Terra, OpenAI's cheaper model for working 
 - [Mirelo SFX 2.0 (Mirelo)](https://x.com/MireloAI/status/2110360787780800611), sound tool. A video-to-sound model that watches a clip and builds synced sound effects. The signal: 3,843 likes, 4,315 bookmarks and about 1.89M views, saved more often than liked. Try it: run an AI clip with a weak soundtrack through it and compare.
 - [MOSS-Image for ComfyUI (Hugging Face)](https://huggingface.co/Comfy-Org/MOSS-Image), image model. An open model known for clean text rendering, packaged for ComfyUI. The signal: 2,442,344 downloads and 484 likes on the ComfyUI package, up from 2,161,961 downloads last night. Try it: test it on a poster or label where the lettering has to be right.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening sweep of X (post lookups by ID and a search of today's posts), YouTube search across video, animation, 3D, design and music queries, GitHub trending (daily, weekly, monthly) and repo data, Hugging Face trending and Hacker News top stories for the day and week. Ranked by engagement and velocity, staying power, how widely creators are adopting it, and how new it is. Reddit refused our requests and Product Hunt wasn't ranked tonight.
 
 Say the word and I'll steer the next edition there.

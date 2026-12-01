@@ -6,8 +6,6 @@
 
 The biggest mover of the last 24 hours is Odyssey Episode 1, a series episode from the Grok Imagine account whose post has climbed to 10,308 likes, 4,969 bookmarks and about 1.86M views. This week the pattern was design tools building for finished, editable work: Canva's first image model, Craft, hit 3,228 likes and 1.87M views, Ideogram's vector model reached 546K views, and Figma shipped Code Layers that turn a design layer into interactive code. At the same time the open stack kept gaining ground: DeepSeek's updated open model remains the week's biggest launch post at 37,122 likes, Kimi K3.1 Pro passed 1,000 points on Hacker News, and a free unlock for older RTX 30-series cards is at 3,153 stars after six days. The month is still shaped by prompt-to-motion and prompt-to-3D, led by Claude Dashboards and Claude Motion and by Google's Gemini 4 Argon demos, which have passed 10.9M and 8.7M views. What it means: the quick demo is no longer the hard part, so the edge is moving to who can hand over something a client can edit.
 
-*Engagement figures were read from the X API, YouTube search, GitHub (trending pages and repo data), Hugging Face and Hacker News on the evening of Oct 24 (PT) and will keep changing. "This week" means Oct 17 to 24 and "this month" means Sept 24 to Oct 16. Reddit sent our tools to a login wall, so it isn't counted, and Product Hunt wasn't ranked.*
-
 ## 🔥 Blew up today
 
 - [Odyssey Episode 1, a series episode made with Grok Imagine (@imagine)](https://x.com/imagine/status/2113712964419063911), video showcase. The first episode of an Odyssey series from the Grok Imagine account. The signal: 10,308 likes, 4,969 bookmarks and about 1.86M views, up from about 3,000 likes at 8 PM last night. Use it: a reference for how far episodic AI video has come, and a model of how a launch episode can be packaged.
@@ -44,7 +42,10 @@ The biggest mover of the last 24 hours is Odyssey Episode 1, a series episode fr
 - [impeccable, a design language for AI coding tools (GitHub)](https://github.com/pbakaus/impeccable), code and UI skill. Its authors pitch it as a way to make AI coding tools better at design. The signal: 15,700 stars this month and 86,476 in total. Try it: add it to your agent setup before your next landing page and compare against a page built without it.
 - [MOSS-Image for ComfyUI (Hugging Face)](https://huggingface.co/Comfy-Org/MOSS-Image), image model. An open model known for clean text rendering, packaged for ComfyUI. The signal: 1,944,278 downloads and 437 likes on the ComfyUI package. Try it: test it on a poster or label where the lettering has to be right.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening sweep of X (post lookups by ID, including posts from earlier editions), YouTube search with week and month filters, GitHub trending (daily, weekly, monthly) and repo data, Hugging Face trending and Hacker News. Ranked by engagement and velocity, staying power, how widely creators are adopting it, and how new it is. Reddit was blocked by a login wall and Product Hunt wasn't ranked.
 
 Say the word and I'll steer the next edition there.

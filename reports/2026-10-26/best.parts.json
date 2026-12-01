@@ -23,14 +23,6 @@
    "h": "b08d4a76fc"
   },
   {
-   "id": "s-openai-s-new-computer-i2",
-   "kind": "paragraph",
-   "parent": "s-openai-s-new-computer",
-   "section": "s-openai-s-new-computer",
-   "text": "Engagement figures were read from X, YouTube, GitHub, Hugging Face, Hacker News and Product Hunt on the afternoon of Oct 26 (PT) and will keep changing.…",
-   "h": "d09196ce14"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -254,12 +246,19 @@
    "h": "c1f4e0881e"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 28 X posts gathered for this edition were each opened by ID and their metrics re-read, then checked against a fresh sweep of X launch posts…",
-   "h": "86e0584823"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

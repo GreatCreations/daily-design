@@ -6,8 +6,6 @@
 
 The month still belongs to design you ask for in plain words. Claude Motion and Claude Dashboards, which turn a prompt into an animated explainer or a live dashboard, remain the most-liked and most-saved AI design launch of the past month by a wide margin, and Google's video of Gemini 4 Argon building a 3D world in Blender has now passed 7.7 million views. This week the story shifted to who owns the model. Canva shipped Craft, its first image model built for design work, a day after Ideogram released its first vector model, so two design companies now train models aimed at editable, client-ready output rather than pretty pictures. At the same time the open side surged: DeepSeek's updated open model became the week's biggest launch post, creators are calling it a new benchmark for motion design, and on GitHub an agent toolkit for taking apart apps and games gained more than 88,000 stars in seven days. What it means: the gap between a rough idea and a finished, editable piece keeps shrinking, so the edge is moving to taste, a clear brief and knowing which model to point at which job.
 
-*Engagement figures were read from the X API, YouTube search, GitHub (trending pages and repo data), Hugging Face and Hacker News on the evening of Oct 23 (PT) and will keep changing. "This week" means Oct 16 to 23 and "this month" means Sept 23 to Oct 15. Reddit sent our tools to a login wall, so it isn't counted, and Product Hunt wasn't ranked.*
-
 ## 🔥 Blew up today
 
 - [Kimi K3.1 Pro, Moonshot's open-weight model for coding, games and 3D (Kimi)](https://www.kimi.ai/blog/kimi-k3-1-pro), code and 3D model. Moonshot calls it its most capable open-weight model, and [Design Arena says](https://x.com/DesignArena/status/2113684321479557197) it can build projects in Unreal, Unity and Godot and do parametric 3D in Blender and CAD. The signal: [744 points on Hacker News](https://news.ycombinator.com/item?id=50212065) in about ten hours. Try it: give it the same three.js scene or Blender script prompt you use with your usual model and compare the results side by side.
@@ -41,7 +39,10 @@ The month still belongs to design you ask for in plain words. Claude Motion and 
 - [Krea 3, an image model built for editing (Krea)](https://www.krea.ai/krea-3), image model. Fast 2K edits with bounding-box control and multi-turn changes. The signal: the [beta launch post](https://x.com/krea_ai/status/2110760037128012146) has 2,216 likes, 1,092 bookmarks and about 524K views, plus [352 points on Hacker News](https://news.ycombinator.com/item?id=50105648). Try it: generate several angles of one product shot and compare them.
 - [MOSS-Image for ComfyUI (Hugging Face)](https://huggingface.co/Comfy-Org/MOSS-Image), image model. A 5B open model known for clean text rendering, packaged for ComfyUI. The signal: 1,606,363 downloads on the ComfyUI package, and it sits near the top of Hugging Face's trending list. Try it: test it on a poster or label where the lettering has to be right.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening sweep of X (lab and creator accounts, keyword search and direct post lookups), YouTube search with week and month filters, GitHub trending (daily, weekly, monthly) and new-repo star counts, Hugging Face trending and Hacker News. Ranked by engagement and velocity, staying power, how widely creators are adopting it, and how new it is. Reddit was blocked by a login wall and Product Hunt wasn't ranked.
 
 Want a deeper dive on any of these, or more of one medium next time? Say the word and the next edition will steer there.

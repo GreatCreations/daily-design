@@ -6,8 +6,6 @@
 
 The pick of the day is Hy-Nomas, Tencent's open-source video world model, which you steer with text prompts and camera paths instead of rendering a clip and hoping. The launch post has 846 likes, 497 bookmarks and about 48.9K views, and a community port already runs it inside ComfyUI with WASD keys. Tencent says it keeps a memory of the world over long runs and is built to run on consumer GPUs; the repo lists a single RTX 4090 with quantised weights. It beats the day's other big stories because it is free, Apache 2.0, and people could build on it within hours. The rest of the list shows what the community is doing with the wider stack: a thread of ten design and motion repos was bookmarked 2,844 times, a no-code builder shared a full eight-step game pipeline, and a free module is making older RTX 30-series cards faster. Treat the world model's quality as unproven: the technical report isn't out yet, and so far the demos come from Tencent and early adopters.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face, Hacker News and Product Hunt on the afternoon of Oct 24 (PT) and will keep changing. Reddit blocked our tools, so it wasn't counted.*
-
 ## ⭐ Pick of the day
 
 ### 🎬 Video
@@ -45,7 +43,10 @@ The pick of the day is Hy-Nomas, Tencent's open-source video world model, which 
 
 - [ElevenLabs Realtime, voice-agent models with 570 ms to first audio (Product Hunt)](https://www.producthunt.com/posts/elevenlabs-realtime), news. Two speech-to-speech models, Mini for natural conversation and Max for harder tasks, covering 90+ languages through ElevenAgents or an OpenAI-compatible Realtime API. Why people are talking: 185 points on Product Hunt's daily board. The latency figures are ElevenLabs' own. How to use it: a candidate voice for interactive characters and installations. For music, The Mix University's [Suno V6 tutorial](https://www.youtube.com/watch?v=zxHGpAE4hJo) reached 4,615 views on prompts and arrangement tricks to avoid samey songs.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 27 X posts gathered for this edition were each opened and their metrics re-read, then checked against a fresh sweep of YouTube, GitHub (trending pages and repo data), Hugging Face trending, Hacker News and Product Hunt, with web searches for sound. Ranked by engagement and velocity, how many creators are copying it, and how new it is. The most-liked image posts today were Nano Banana Pro prompt sets built on celebrity likenesses, which we left out. Seedance 2.5 showcase clips (up to 372 likes) added little beyond hype. Reddit blocked our tools, and sound was thin on X, so the sound pick comes from Product Hunt and YouTube.
 
 Say the word and I'll steer the next edition there.

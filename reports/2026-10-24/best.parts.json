@@ -23,14 +23,6 @@
    "h": "3944ab3bb7"
   },
   {
-   "id": "s-open-world-model-you-i2",
-   "kind": "paragraph",
-   "parent": "s-open-world-model-you",
-   "section": "s-open-world-model-you",
-   "text": "Engagement figures were read from X, YouTube, GitHub, Hugging Face, Hacker News and Product Hunt on the afternoon of Oct 24 (PT) and will keep changing.…",
-   "h": "63dc476677"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -53,6 +45,7 @@
    "parent": "s-pick-of-the-day-video",
    "section": "s-pick-of-the-day",
    "medium": "video",
+   "type": "repo/tool",
    "title": "Hy-Nomas, Tencent's open-source interactive video world model (Tencent Hunyuan)",
    "url": "https://github.com/Tencent-Hunyuan/Hy-Nomas",
    "text": "Hy-Nomas, Tencent's open-source interactive video world model (Tencent Hunyuan), model. Text prompts and camera trajectories steer a generated world segment…",
@@ -229,6 +222,7 @@
    "parent": "s-ranked-picks-image",
    "section": "s-ranked-picks",
    "medium": "image",
+   "type": "repo/tool",
    "title": "Fibo 2.0 for ComfyUI, an open image and edit model (Comfy-Org, Hugging Face)",
    "url": "https://huggingface.co/Comfy-Org/Fibo-2.0",
    "text": "Fibo 2.0 for ComfyUI, an open image and edit model (Comfy-Org, Hugging Face), model. Bria's text-to-image and edit models, repackaged for ComfyUI. Why it's…",
@@ -257,12 +251,19 @@
    "h": "155e0e55a8"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 27 X posts gathered for this edition were each opened and their metrics re-read, then checked against a fresh sweep of YouTube, GitHub (trending…",
-   "h": "42be5b4e37"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

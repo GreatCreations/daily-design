@@ -891,6 +891,7 @@
    "kind": "item",
    "parent": "s-updates-to-things-we",
    "section": "s-updates-to-things-we",
+   "medium": "image",
    "type": "update",
    "title": "Kromoss updated four times since yesterday (Hugging Face)",
    "url": "https://huggingface.co/lodestones/Kromoss",

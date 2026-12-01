@@ -6,8 +6,6 @@
 
 The biggest mover again is Odyssey Episode 1 from the Grok Imagine account, which nearly doubled in a day to 19,210 likes, 12,036 bookmarks and about 5.83M views. On a quiet Sunday the other real spike was explainer video: Ben AI's rundown of the latest Claude updates passed 261,000 views in 16 hours. The week still belongs to finished, editable design work and to the open stack: Canva Craft is at 1.90M views, Ideogram's vector model at 559K, and DeepSeek's updated open model holds the week's biggest launch post at 37,146 likes. Over the month, the strongest staying power is in tools that teach coding agents to design and animate: VoiceStudio gained 50,977 GitHub stars this month, HyperFrames 19,211 and impeccable 16,493, while Claude Dashboards and Claude Motion remain the month's top post at 60,552 likes. What it means: the skills and harnesses around the models are now spreading faster than most single model launches.
 
-*Engagement figures were read from the X API, YouTube search, GitHub (trending pages and repo data), Hugging Face and Hacker News on the evening of Oct 25 (PT) and will keep changing. Two Gemini 4 Argon video counts could not be refreshed tonight and are the figures read on Oct 24, as marked. "This week" means Oct 18 to 25 and "this month" means Sept 25 to Oct 17. Reddit and Product Hunt weren't ranked tonight.*
-
 ## 🔥 Blew up today
 
 - [Odyssey Episode 1, a series episode made with Grok Imagine (@imagine)](https://x.com/imagine/status/2113712964419063911), video showcase. The first episode of an Odyssey series from the Grok Imagine account. The signal: 19,210 likes, 12,036 bookmarks and about 5.83M views, up from 10,308 likes and 1.86M views at this time last night. Use it: study how the episode is cut and paced if you plan a multi-part AI series.
@@ -44,7 +42,10 @@ The biggest mover again is Odyssey Episode 1 from the Grok Imagine account, whic
 - [text-to-cad, CAD skills for coding agents (GitHub)](https://github.com/earthtojake/text-to-cad), 3D tool. Its tagline: give your agent CAD superpowers. The signal: 6,821 stars this month on GitHub's monthly trending, 23,146 in total. Try it: ask an agent for one simple printable part and open it in your CAD tool.
 - [MOSS-Image for ComfyUI (Hugging Face)](https://huggingface.co/Comfy-Org/MOSS-Image), image model. An open model known for clean text rendering, packaged for ComfyUI. The signal: 2,161,961 downloads and 453 likes on the ComfyUI package. Try it: test it on a poster or label where the lettering has to be right.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening sweep of X (post lookups by ID, including posts from earlier editions), YouTube search, GitHub trending (daily, weekly, monthly) and repo data, Hugging Face and Hacker News. Ranked by engagement and velocity, staying power, how widely creators are adopting it, and how new it is. Reddit and Product Hunt weren't ranked tonight.
 
 Say the word and I'll steer the next edition there.

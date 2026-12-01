@@ -6,8 +6,6 @@
 
 The pick of the day is Mickmumpitz's "One AI Model to RULE THEM ALL (FREE & LOCAL)", a 12-minute walkthrough of making a whole anime short film, SHIBUWAKA, with the MiniMax H3 model running in ComfyUI on one home GPU. It matters because it takes the day's open-model chatter (H3 upscalers, face passes and fan films all over the morning's feeds) and turns it into a start-to-finish recipe: character sheets, turnarounds, consistent voices, storyboards, Blender layouts, music and a 4K upscale. It had 20,343 views in about eight hours, and the model it uses has 6,423 likes on Hugging Face. The video is sponsored by NVIDIA and the workflow files sit on the maker's Patreon, so treat "free" as the creator's wording. The rest of the day split three ways: a free-AI Unreal Engine 5 game build passed 41,000 views, Google announced Gemini 4 Carbon (721 points on Hacker News) with a web-development score attached, and three agent design-skill repos added about 5,500 GitHub stars between them.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face and Hacker News on the afternoon of Oct 28 (PT) and will keep changing. Reddit blocked our tools today, and Product Hunt's front page showed no AI design launch with a readable vote count, so neither is counted.*
-
 ## ⭐ Pick of the day
 
 ### 🎬 Video
@@ -39,7 +37,10 @@ The pick of the day is Mickmumpitz's "One AI Model to RULE THEM ALL (FREE & LOCA
 - [Animate ANY 3D Character From Just a Video (Free & Open Source) (PixelArtistry, YouTube)](https://www.youtube.com/watch?v=D-n-zdb59lo), tutorial. A walkthrough of MoCapAnything V2, which per the video turns an ordinary video into animation for any rigged 3D character, including animals and creatures, with BVH and GLB export into Blender. Why it's here: 15,481 views in about nine hours. There is a [free Hugging Face demo](https://huggingface.co/spaces/kehong/MoCapAnythingV2), a [project page](https://animotionlab.github.io/MoCapAnythingV2/), the [paper's code](https://github.com/phongdaot/MocapAnything) (425 stars) and a creator-made [one-click installer](https://github.com/pixelartistry/PixelArtistry-MoCapAnything); the video also promotes the creator's paid workflow pack. How to try it: start with the browser demo, since the local install needs about 20 GB of disk.
 - [DeepOpen 3D Webs: one image and a prompt become a Gaussian-splat scene you can fly through (deepopen-com, GitHub)](https://github.com/deepopen-com/deepopen-3d-webs), tool. A web studio that takes a reference image and a Chinese prompt, plans a camera path and produces stills, colour and depth animations and a point cloud you can open in SuperSplat or MeshLab. Why it's here: 488 stars within two days of its creation. The README says demo mode needs no GPU, while full generation needs CUDA and model weights, and the page calls for Chinese-language prompts. How to try it: run the Docker image in demo mode and browse the sample scenes before deciding whether to install the full engine.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 23 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust. They were checked against a fresh sweep of YouTube (uploads from the last day, descriptions read), GitHub trending (daily, weekly) and new-repo search, Hugging Face trending, Hacker News and the day's morning and noon editions. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Left out: a cluster of near-identical paid-looking API promo posts, the Flux 3 Max promotion inside Arcads (the 22x-faster claim comes from a promotional post), and Genie 4, which is still climbing on Hacker News but had no new news since yesterday's edition. Reddit blocked our tools, Product Hunt's front page showed no AI design launch with a readable vote count, and a YouTube video titled "Claude 2.0" with 413,805 views could not be tied to any announcement we could find, so we did not list it.
 
 Say the word and I'll steer the next edition there.

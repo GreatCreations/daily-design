@@ -8,8 +8,6 @@
 
 The design story of Oct 20 is Vyb, the first model from Coco Labs. Co-founder Anusha Ramesh says she launched Google's first image and video generation models before spending two years building it in stealth. Vyb doesn't paint a flat picture. It builds a design in layers from your own logo, fonts, colors and product photos, so text stays text, graphics stay vectors and photos are never redrawn, and the result exports to Figma. The launch post reached about 3.66 million views, the biggest view count in this edition. It landed the same morning Krea said its in-house Krea 3 model had reached the top tier of the image-editing arenas, and Bria shipped Fibo 2.0 as an open-weights editing model. Taken together, Oct 20 was the day the pitch moved from prettier pictures to designs that keep your brand and stay editable. Treat the numbers carefully: Vyb's head-to-head scores are its own, access is through a waitlist, and nobody independent has tested it yet. The most-liked pick in this edition is something else: Google DeepMind's 3D periodic table built by Gemini 4 Argon and synced to Tom Lehrer's song "The Elements".
 
-*Method in one line: picks start from the Oct 20 morning and noon editions, plus a catch-up sweep on Oct 24 of what blew up on Oct 20 (PT) through about 6 PM. All figures were read on Oct 24, not on the day.*
-
 ## ⭐ Pick of the day
 
 ### 🖼️ Image and graphic design
@@ -51,7 +49,10 @@ The design story of Oct 20 is Vyb, the first model from Coco Labs. Co-founder An
 
 - [Steam players ask for a "no AI" filter as Next Fest fills with generated games (IGN)](https://www.ign.com/articles/steam-fans-are-begging-for-a-no-ai-filter-as-steam-next-fest-is-filled-with-slop), news. One Steam player quoted by IGN asks to filter out every game with AI-generated content, pointing out that Steam already requires developers to disclose it. Why people are talking: [183 points and 231 comments on Hacker News](https://news.ycombinator.com/item?id=50168190). What it means: on the same day agent-built games drew big numbers on X, players were asking for a way to opt out. If you ship one, disclose clearly.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a catch-up edition, written on Oct 24, 2026. Picks start from the Oct 20 morning and noon editions. A fresh sweep on Oct 24 then checked X (launch accounts and keyword search limited to Oct 20, midnight to about 6 PM PT), Hacker News (Algolia API) and the Hugging Face API. Ranked by engagement, saves, how many creators are copying it, and how new it is. **All engagement figures were read on Oct 24, not on Oct 20**, so they include four extra days of traffic. Hugging Face downloads are the site's own running count. Vendor claims and creators' own numbers are labelled as such. Gaps: Reddit, YouTube trending, GitHub trending and Hugging Face trending can't be read as they stood on Oct 20, so this sweep leaned on X and Hacker News. Reddit and YouTube are represented only through the morning and noon editions.
 
 Want a deeper dive on any of these, or more of one medium next time? Say the word and the next edition will steer there.

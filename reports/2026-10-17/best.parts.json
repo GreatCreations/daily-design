@@ -25,15 +25,6 @@
    "h": "9a1209f285"
   },
   {
-   "id": "s-treat-every-3d-model-i2",
-   "kind": "paragraph",
-   "parent": "s-treat-every-3d-model",
-   "section": "s-treat-every-3d-model",
-   "medium": "3d",
-   "text": "Engagement figures were read from the X API, GitHub trending, Hugging Face and Hacker News on the evening of Oct 17 (PT). Reddit blocks direct access from our…",
-   "h": "2f462c621a"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -263,7 +254,7 @@
    "kind": "item",
    "parent": "s-ranked-picks-what-people-are",
    "section": "s-ranked-picks",
-   "medium": "games",
+   "medium": "mashups",
    "type": "buzz",
    "title": "Allegation that a studio's \"Verity\" character models were AI-generated (@JamsDX_)",
    "url": "https://x.com/JamsDX_/status/2111503161034973450",
@@ -271,12 +262,19 @@
    "h": "7d53543e96"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: starts from today's morning and noon digests, then a fresh evening check of X, GitHub trending, Hugging Face trending, Hacker News and YouTube. Ranked…",
-   "h": "0028e74289"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

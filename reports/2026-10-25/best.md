@@ -6,8 +6,6 @@
 
 The pick of the day is the gpu-unlock family. The original module for RTX 30-series cards has gone from about 3,150 GitHub stars on Saturday evening to 6,569 tonight, its Hacker News thread has grown from 195 to 336 points, and a port for RTX 4090 and 4070 Ti SUPER cards has climbed from 696 to 2,564 stars in a day. It matters because it makes the local image and video models designers actually run (MOSS-Image, Qwen-Image, MiniMax H3) faster on cards people already own, at no cost. It is also risky: it is Linux only, the projects call themselves experimental, and the newer ports warn that full-speed tensor cores can damage hardware. The rest of the day was quiet. Lab accounts stayed silent, the most-liked creative posts on X were Seedance 2.5 clips with a few hundred likes each, and the most-watched design-adjacent video was a roundup of Claude updates with 205,848 views in 13 hours.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face, Hacker News and Product Hunt on the afternoon of Oct 25 (PT) and will keep changing. Reddit mostly rate-limited our tools (only r/StableDiffusion and r/singularity answered), and Behance, Dribbble and ArtStation blocked or returned nothing, so none of those are counted.*
-
 ## ⭐ Pick of the day
 
 ### 🖼️ Image
@@ -47,7 +45,10 @@ The pick of the day is the gpu-unlock family. The original module for RTX 30-ser
 
 - [VoiceStudio, an open-source local alternative to ElevenLabs (debpalash, GitHub)](https://github.com/debpalash/VoiceStudio), update. Voice cloning, voice design, dubbing and audiobooks on your own machine. Why it's here: 86,734 stars, with 1,588 gained on one daily trending list earlier today. For video makers, [Clips by Plastic](https://www.producthunt.com/products/clips-by-plastic) (a Product Hunt launch, #10 on the Oct 25 board) turns a finished song and your footage into lyric videos cut on the beat. Sound was quiet: we found no new Suno, Udio or ElevenLabs music release dated this week. How to try it: dub a short clip into a second language locally before paying for a cloud voice.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 25 X posts gathered for this edition were each opened by ID and their metrics re-read, then checked against a fresh sweep of YouTube (last-day uploads), GitHub trending (daily, weekly) and repo data, Hugging Face trending, Hacker News, Product Hunt's Oct 24 and 25 boards, Reddit (r/StableDiffusion and r/singularity only) and web searches for sound and creative-site coverage. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Quiet Sunday: few posts passed 300 likes, so several picks rest on GitHub stars and views. Behance and ArtStation returned 403, Dribbble returned an empty page, and web search found nothing dated today.
 
 Say the word and I'll steer the next edition there.

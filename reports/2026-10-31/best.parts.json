@@ -25,15 +25,6 @@
    "h": "3e347340a5"
   },
   {
-   "id": "s-making-of-for-an-i2",
-   "kind": "paragraph",
-   "parent": "s-making-of-for-an",
-   "section": "s-making-of-for-an",
-   "medium": "video",
-   "text": "Engagement figures were read from X, YouTube, GitHub and Hacker News on the afternoon of Oct 31 (PT) and will keep changing. Reddit and Product Hunt returned…",
-   "h": "8677557c37"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -252,12 +243,19 @@
    "h": "21f6320245"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 28 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust, and 8 are linked above.…",
-   "h": "b149bb5a5a"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

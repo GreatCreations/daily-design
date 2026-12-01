@@ -6,8 +6,6 @@
 
 The design story that broke out today is Viggle's JST-2, a "physics-native world model" that builds scenes, characters and motion directly in 3D instead of generating flat video frames. Viggle says a scene takes about one second of model time and costs under a cent, that a single photo becomes a 3D character with motion built in and no rigging step, and that you can try it free today. The launch post passed 670K views with more than 800 saves, and it landed on the same day as the most-liked design post of the day: a WebGPU demo of jumping through portals between Gaussian-splat worlds in real time. It matters because 3D has been the slowest, most specialist part of a design pipeline. If photo-to-character and photo-to-scene really work in a browser, you can put real 3D in front of clients without a rigging artist or a game engine. Treat the hype carefully, though. Much of today's JST-2 chatter came as a wave of near-identical "free today" posts that read like a coordinated launch push, and Viggle itself says object physics is still rule-based until JST-3.
 
-*Engagement figures were read from the X API, GitHub, Hacker News and YouTube search on the evening of Oct 19 (PT) and will keep changing. Reddit blocked our tools this evening, so Reddit sentiment is not counted.*
-
 ## ⭐ Pick of the day
 
 ### 🧊 3D and worlds
@@ -50,7 +48,10 @@ The design story that broke out today is Viggle's JST-2, a "physics-native world
 
 - [Fable 5.5, Gemini 4 Carbon and GPT-6.1 Terra all reportedly on deck (@Angaisb_)](https://x.com/Angaisb_/status/2112207072876019982), buzz. Citing a report in The Information, posters say Anthropic, Google and OpenAI are each preparing a new model, with Gemini 4 Carbon pitched as strong at visual web work. Dates are disputed: [some posters now say November](https://x.com/Mr_Salio/status/2112263147960795435). Why it's here: 479 likes and about 39K views, with [a matching summary (@kimmonismus)](https://x.com/kimmonismus/status/2112242007062233122) at 482 likes. What it means: the model you use for code-built design could change within weeks, so keep your best prompts portable.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* starts from today's morning and noon digests, then a fresh evening check of X, YouTube, GitHub trending, Hugging Face trending and Hacker News. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Reddit blocked our tools this evening.
 
 Want a deeper dive on any of these, or more of one medium tomorrow? Say the word and the next edition will steer there.

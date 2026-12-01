@@ -25,15 +25,6 @@
    "h": "a9fda31a42"
   },
   {
-   "id": "s-open-free-model-just-i2",
-   "kind": "paragraph",
-   "parent": "s-open-free-model-just",
-   "section": "s-open-free-model-just",
-   "medium": "video",
-   "text": "Engagement figures were read from the X API, GitHub, Hugging Face and YouTube on the evening of Oct 18 (PT) and will keep changing. Reddit blocked our tools…",
-   "h": "bbdfa5ecf1"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -56,7 +47,7 @@
    "parent": "s-pick-of-the-day-code-ui-and",
    "section": "s-pick-of-the-day",
    "medium": "video",
-   "type": "tutorial",
+   "type": "repo/tool",
    "title": "DeepSeek-V4.1-Flash-1017, open weights (Hugging Face)",
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
    "text": "DeepSeek-V4.1-Flash-1017, open weights (Hugging Face), model. DeepSeek's Oct 17 update to V4.1 Flash: stronger benchmarks, faster task completion and shorter…",
@@ -275,6 +266,7 @@
    "kind": "item",
    "parent": "s-ranked-picks-what-people-are",
    "section": "s-ranked-picks",
+   "medium": "games",
    "type": "buzz",
    "title": "“Make sure your game is fun without a bunch of fancy art” (@pvncher)",
    "url": "https://x.com/pvncher/status/2111613394143027269",
@@ -282,12 +274,19 @@
    "h": "26c9e4f388"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: starts from today's morning and noon digests, then a fresh evening check of X, YouTube, GitHub trending, Hugging Face trending and Hacker News. Ranked…",
-   "h": "3415513aa2"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

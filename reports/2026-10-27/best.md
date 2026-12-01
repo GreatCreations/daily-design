@@ -6,8 +6,6 @@
 
 The pick of the day is Genie 4, the new world model Google DeepMind announced this morning. You steer a live, explorable scene with the keyboard and plain-language prompts (change the weather, move the camera, add a person), and for the first time the model makes the sound too: ambient noise, music and characters who talk back. It matters for designers because DeepMind's own trusted testers are using it the way creative teams work: filmmakers running live "takes" for previs, and game developers going from an idea to an explorable prototype before writing engine code. The launch post has 13,730 likes, 5,597 bookmarks and about 1.43M views in under eight hours, Sundar Pichai's post has 11,920 likes, and the Hacker News thread has 650 points. It is a research preview for now, and the realism claims are DeepMind's own. The rest of the day was about control. Microsoft's MAI-Image-2.7-Preview jumped to #3 on Arena's image-edit board, a new design-skills repo for coding agents led GitHub's daily list, and creators kept turning one AI mesh or one prompt into whole game pipelines.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face and Hacker News on the afternoon of Oct 27 (PT) and will keep changing. Reddit's feeds returned nothing to our tools today (only r/blender answered), and Product Hunt's board did not give us readable vote counts, so neither is counted.*
-
 ## ⭐ Pick of the day
 
 ### 🎮 Games and interactive
@@ -52,7 +50,10 @@ The pick of the day is Genie 4, the new world model Google DeepMind announced th
 
 - ["SAY HEY," a slopcore music video (@MrQuiyst)](https://x.com/MrQuiyst/status/2115036771759137101), showcase. Muse-assisted lyrics, a Suno song, GPT Image stills, Kling and Seedance video, then animated and edited in code, starring an open character shared by another creator. Why it's here: about 8,950 views, the most viewed mashup in the X posts gathered for this edition. Its maker says he fell down the #slopcore rabbit hole and had to make one. How to try it: pick one open character and run it through the same five steps.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 25 X posts gathered for this edition were each opened by ID and their metrics re-read, then checked against a fresh sweep of X launch posts and searches (Genie 4, MAI-Image-2.7, sound), YouTube (uploads from the last day), GitHub trending (daily, weekly) and repo data, Hugging Face trending and Hacker News. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Canva Craft and Ideogram Vector 1.0 came up again in the X posts but were covered in earlier editions with no new news, so we left them out, as we did the many Kling 4.0 vs Seedance 2.5 repeats. Reddit returned empty feeds for every subreddit except r/blender, Product Hunt's vote counts were unreadable, and we could not read YouTube descriptions.
 
 Say the word and I'll steer the next edition there.

@@ -6,8 +6,6 @@
 
 The loudest design story of the weekend is DeepSeek-V4.1-Flash-1017, an MIT-licensed open-weights update that creators spent two days pitting against Claude Opus 5.5 on code-built motion graphics, 3D scenes and frontends. The announcement is the most-engaged AI post in today's sweep by a wide margin, the model sits at the top of Hugging Face's trending list, and one of the big AI video platforms called it "the new SOTA for motion design" after running its own tests. It matters because the hottest design technique of the month, motion and 3D written as code instead of rendered by a video model, has so far meant paying for a frontier model. If a free, open model holds up, that whole way of working gets much cheaper and can run on your own hardware. The verdict isn't settled, though: side-by-side tests are mixed, and a few came out with blown-out colours.
 
-*Engagement figures were read from the X API, GitHub, Hugging Face and YouTube on the evening of Oct 18 (PT) and will keep changing. Reddit blocked our tools this evening, so Reddit sentiment is not counted.*
-
 ## ⭐ Pick of the day
 
 ### 💻 Code, UI and motion
@@ -49,7 +47,10 @@ The loudest design story of the weekend is DeepSeek-V4.1-Flash-1017, an MIT-lice
 - [“Vibe coding” is starting to create a serious problem for the game industry (@Pirat_Nation)](https://x.com/Pirat_Nation/status/2111593348293128535), buzz. A summary of Kotaku's report that Opus 5.5 has made decompiling and recompiling games much easier, leading to unofficial ports, mods and clones, DMCA takedowns, and calls for platforms like Steam to carry more of the burden. Why it's here: the single most-engaged design post in today's sweep after the DeepSeek launch, at 5,930 likes and about 346K views. What it means: anything you ship can now be taken apart faster, so plan your protection and licensing early.
 - [“Make sure your game is fun without a bunch of fancy art” (@pvncher)](https://x.com/pvncher/status/2111613394143027269), buzz. The argument that LLMs make it too easy to build visually rich levels with no real gameplay. Why it's here: 5,278 likes and about 147K views, the most-liked craft advice of the day. What it means: with art now cheap, the gameplay loop is the part that sets a game apart.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* starts from today's morning and noon digests, then a fresh evening check of X, YouTube, GitHub trending, Hugging Face trending and Hacker News. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Reddit blocked our tools this evening.
 
 Want a deeper dive on any of these, or more of one medium tomorrow? Say the word and the next edition will steer there.

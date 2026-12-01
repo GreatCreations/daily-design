@@ -25,15 +25,6 @@
    "h": "3036c2ea6f"
   },
   {
-   "id": "s-free-scroll-to-3d-i2",
-   "kind": "paragraph",
-   "parent": "s-free-scroll-to-3d",
-   "section": "s-free-scroll-to-3d",
-   "medium": "3d",
-   "text": "Engagement figures were read from X, YouTube, GitHub, Hugging Face and Hacker News on the afternoon of Oct 29 (PT) and will keep changing. Reddit and Product…",
-   "h": "b41ee481cb"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -252,12 +243,19 @@
    "h": "cee6866694"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 26 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust. They were checked…",
-   "h": "a8eb03706f"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

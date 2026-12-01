@@ -6,8 +6,6 @@
 
 The pick of the day is "The Making of CRAFT (1979)," a behind-the-scenes film from the LatentDiffusion channel about its fan-made, Minecraft-inspired dark fantasy series, imagined as if it had been shot in the 1970s. It matters because it is a rare AI-film video that shows the whole job instead of only the output: the description lists the tools (Seedance 2.0 and 2.5 through Runway and EvoLink, Midjourney, Nano Banana Pro, ChatGPT image generation, ElevenLabs, Seed Audio 1, Photoshop and Premiere) and says the script was written by the maker and a small team, with manual sound design, compositing, color grading and shot-by-shot fixes on top. The video had 78,978 views about five hours after its premiere. Around it, a blog post signed karpathy described a YouTube-style site built from Hacker News recommendations in about two hours with Opus 5.5 (401 points on Hacker News), the anti-"AI look" skill wave kept growing (unslop is now past 3,300 stars), and Seedance 2.5 clips again made up most of the X video posts we were given.
 
-*Engagement figures were read from X, YouTube, GitHub and Hacker News on the afternoon of Oct 31 (PT) and will keep changing. Reddit and Product Hunt returned 403 to our tools today, so neither is counted.*
-
 ## ⭐ Pick of the day
 
 ### 🎬 Video
@@ -42,7 +40,10 @@ The pick of the day is "The Making of CRAFT (1979)," a behind-the-scenes film fr
 
 - [HairDeck: stylized hair cards and animation bones from a single image (hyz317, GitHub)](https://github.com/hyz317/HairDeck), tool. Per the README, from one image it generates a set of hair cards, with UVs, plus the spring-bone chains that animate them, exportable as a GLB mesh or attached to an avatar and exported as VRM; the authors are from Tsinghua, Carnegie Mellon and the Chinese University of Hong Kong, and the README links an [arXiv paper](https://arxiv.org/abs/2610.40599), model weights and a [Hugging Face demo](https://huggingface.co/spaces/hyz317/HairDeck). Why it's here: 273 stars and 16 forks in about two days, Apache-2.0, and hair cards with rigging are a job that is usually done by hand. Quality claims are the authors'; we did not run it. How to try it: open the Hugging Face demo with a character image of your own and, if it works, export the GLB into Blender.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 28 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust, and 8 are linked above. They were checked against a fresh sweep of YouTube (searches across video, design, game, 3D and music topics, descriptions read for the picks), GitHub trending (daily) and new-repo search, Hugging Face trending models and spaces, the Hacker News front page and the day's morning and noon editions. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Left out: Nano Banana image posts whose prompts sit behind a Telegram link (promotional), a Nano Banana Pro post using a real person's likeness, a design skill whose name is offensive, a hype-style "7 GitHub repos" thread and a list of UI component sites whose links we did not open, an AI music video charting in France that comes from a political news account, the brand-account PixVerse clip, posts with almost no engagement so far (a 25-second train-window clip, a macOS menu bar app for coding agents, an AR horror game, a Mario Kart-style game), a YouTube "free unlimited video" video with 46K views that is mostly tool promotion, an affiliate-linked 3D game contest video, a commentary video on Claude declining to clone existing games, a 1,700-star gallery of AI fashion reference images that we did not examine, a cluster of repositories offering cracked installers for commercial software with 100 to 200 stars each (treated as bait and not opened), and Hallmark and impeccable (no new news today). Reddit and Product Hunt returned 403, so neither is counted.
 
 Say the word and I'll steer the next edition there.

@@ -25,15 +25,6 @@
    "h": "fca194721c"
   },
   {
-   "id": "s-3d-worlds-you-can-i2",
-   "kind": "paragraph",
-   "parent": "s-3d-worlds-you-can",
-   "section": "s-3d-worlds-you-can",
-   "medium": "3d",
-   "text": "Engagement figures were read from the X API, GitHub, Hacker News and YouTube search on the evening of Oct 19 (PT) and will keep changing. Reddit blocked our…",
-   "h": "5ebad72306"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -131,6 +122,7 @@
    "parent": "s-ranked-picks-code-and-ui",
    "section": "s-ranked-picks",
    "medium": "code",
+   "type": "repo/tool",
    "title": "MiniMax M3.1 Flash, the cheap fast model behind \"Space Bunny\" (MiniMax)",
    "url": "https://www.minimax.io/blog/minimax-m31f",
    "text": "MiniMax M3.1 Flash, the cheap fast model behind \"Space Bunny\" (MiniMax), model. The finished version of the anonymous model that topped coding leaderboards…",
@@ -186,6 +178,7 @@
    "parent": "s-ranked-picks-video-and",
    "section": "s-ranked-picks",
    "medium": "video",
+   "type": "repo/tool",
    "title": "Kling 4.0 reaches creators: native 30-second clips, 15 references, 10 keyframes (Kling release notes)",
    "url": "https://kling.ai/release-note/release-history",
    "text": "Kling 4.0 reaches creators: native 30-second clips, 15 references, 10 keyframes (Kling release notes), model. Launched Oct 15 and now spreading through…",
@@ -292,12 +285,19 @@
    "h": "cbc53808ab"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: starts from today's morning and noon digests, then a fresh evening check of X, YouTube, GitHub trending, Hugging Face trending and Hacker News. Ranked…",
-   "h": "3415513aa2"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

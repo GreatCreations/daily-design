@@ -6,8 +6,6 @@
 
 The pick of the day is Nate Herk's "I Told Claude to 'Make it better' 100 Times," a YouTube experiment that gives Claude Code one bad coffee-shop website and asks for 100 rounds of improvement, once with Sonnet 5.5 and once with Opus 5.5. It matters because it tests the habit behind much of today's agent-made design, which is to keep telling the model to try again, and it reports where that stops working: Sonnet made small, careful changes, while Opus kept adding features until the site reached 21,000 lines and started breaking itself, per the video description. The video had 174,762 views about a day after upload, up from 89,350 when this morning's edition read it. Around it, long Seedance 2.5 clips drew the most X engagement of the day, a new Claude skill called unslop passed 1,100 GitHub stars in about a day, and a video-to-game kit built on fal turned 31 generated videos into playable three.js games.
 
-*Engagement figures were read from X, YouTube, GitHub, Hacker News and Hugging Face on the afternoon of Oct 30 (PT) and will keep changing. Reddit and Product Hunt could not be read by our tools today, so neither is counted.*
-
 ## ⭐ Pick of the day
 
 ### 💻 Code and UI
@@ -41,7 +39,10 @@ The pick of the day is Nate Herk's "I Told Claude to 'Make it better' 100 Times,
 
 - [Ultra Water: a real-time FFT ocean renderer for three.js (Humpalumps, GitHub)](https://github.com/Humpalumps/Ultra-Water), tool. Per the README, shore breakers, foam, caustics, underwater rendering and buoyancy in WebGL2, with a demo island scene and camera shots you can pick from a dropdown. The author's benchmark on an RTX 3060 is 3.3 to 4.8 ms a frame (about 208 to 303 fps uncapped) at 1440p-equivalent, and the README says the design was argued out with a second agent. Why it's here: 436 stars and 59 forks within about two days, MIT licensed. There is no hosted demo, so you run it locally with `npm install` and `npm run dev`. How to try it: run it and cycle the camera shots from open ocean to underwater.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 21 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust, and 6 are linked above. They were checked against a fresh sweep of YouTube (uploads from the last day, descriptions read), GitHub trending (daily, weekly) and new-repo search, Hugging Face trending, Hacker News and the day's morning and noon editions. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Left out: impeccable (gained 2,299 stars today, but it was in yesterday's edition and today's morning edition with no new news), Geist Serif and the Florilegium LaTeX flowers (both well-liked on Hacker News but not AI work), nesformer (an NES CPU compiled into model weights, 161 points on Hacker News, a curiosity rather than a design story), the Claude Code extension compromise advisory (security, not design), a claim that Higgsfield sent ComfyUI a cease-and-desist letter (we could not corroborate it beyond a single forum post), two Lovart 2.0 videos and a Figma Weave video (affiliate or sponsor links), and the many small image-model comparison posts and the Halloween challenge announcement, which fell below the engagement bar. Reddit (connection error) and Product Hunt (403) blocked our tools, so neither is counted.
 
 Say the word and I'll steer the next edition there.

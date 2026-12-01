@@ -6,8 +6,6 @@
 
 The big story of the week and the month is the same one: the hottest AI design work is being made as code you can edit, not as pixels you regenerate. Figma's Config India launch put real website code on the canvas as Code Layers, the most-saved 3D posts have Claude write Python that builds every Blender model piece by piece, and a month of motion-design clips came from code-only animation with no video model at all. Meanwhile the image race got crowded and cheap fast: Qwen-Image-2.1-Turbo, Nano Banana 2.1, FLUX 3 Image Klein and Krea 3 all landed within ten days, and the open-weights ones are already running in ComfyUI. The practical takeaway is that taste files, scripts and design systems are becoming the thing a designer actually owns.
 
-*Engagement figures were read from the X API, GitHub trending (weekly and monthly), Hugging Face trending, Hacker News and YouTube search on the evening of Oct 17 (PT). "This week" means Oct 10 to 17 and "this month" means Sept 17 to Oct 9. Reddit and Product Hunt block direct access from our tools, so they aren't counted.*
-
 ## 🔥 Blew up today
 
 - [Make game models with Claude Opus 5.5 + Blender, "treat every model as code" (@rewind02)](https://x.com/rewind02/status/2111393368097849615), 3D tutorial. Opus connects to Blender through MCP and writes Python that builds each model part by part, so a change is an edit and a rerun instead of a resculpt. The signal: 982 likes, 1,505 bookmarks and about 43K views in its first day, with far more saves than likes. Try it: connect Claude to Blender MCP, ask for one simple prop, then ask for a change and watch it edit the script.
@@ -42,7 +40,10 @@ The big story of the week and the month is the same one: the hottest AI design w
 - [ComfyUI for animation: keyframes to full character animation (ComfyUI)](https://x.com/ComfyUI/status/2107166635312414777), animation workflow. Load a few keyframes and one graph generates the in-betweens into a finished animation. The signal: 466 likes and 445 bookmarks, nearly one save per like, which says people plan to use it. Try it: draw five poses of a simple character and let the graph fill in the motion.
 - [Drama-3 text-to-speech (Fish Audio, Hugging Face)](https://huggingface.co/fishaudio/drama-3), sound model. An open text-to-speech model released this month. The signal: 623 likes and 8,193 downloads on Hugging Face, and the top-trending sound model on the site this week. Try it: voice a short scene of dialogue and compare it with VoiceStudio above.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh search of X (lab and creator accounts and keyword searches over the past week and month), GitHub trending (daily, weekly and monthly), Hugging Face trending models and Spaces, Hacker News top stories for the week and month, and YouTube's most-viewed uploads this week. Ranked by engagement and velocity, staying power, how widely creators are copying it, and how new it is. Reddit and Product Hunt block our tools, so they aren't counted.
 
 Want a deeper dive on any of these, or a different mix of mediums in the next edition? Say the word and it will steer there.

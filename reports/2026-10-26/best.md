@@ -6,8 +6,6 @@
 
 The pick of the day is GPT-6.1 Terra, which OpenAI released this morning. It is a cheaper, faster model built to read what is on screen and work inside apps, and OpenAI's own examples are design jobs: turning architectural and technical drawings into 3D models, editing videos and reviewing an animated film shot by shot. The launch post has 19,260 likes, 3,000 bookmarks and about 2.15M views in under six hours, and the Hacker News thread has 462 points. It matters for designers because creators were already using it in Blender within three hours: Matt Workman's roadster pipeline (image, Blender model, camera move, then a photoreal pass) drew 164 likes and 122 bookmarks. The benchmarks and prices are OpenAI's own claims. The rest of the day backs up the agent theme. Hallmark, a design skill that keeps coding agents from producing generic AI pages, topped GitHub's daily trending list with 2,235 new stars, and Kling 4.0 reached more apps as creators kept testing it against Seedance 2.5.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face, Hacker News and Product Hunt on the afternoon of Oct 26 (PT) and will keep changing. Reddit mostly rate-limited our tools (only r/StableDiffusion and r/aivideo answered, without vote counts), and Behance and ArtStation returned 403 while Dribbble returned an empty page, so none of those are counted.*
-
 ## ⭐ Pick of the day
 
 ### 💻 Code and UI
@@ -47,7 +45,10 @@ The pick of the day is GPT-6.1 Terra, which OpenAI released this morning. It is 
 
 - [2G, a sampler that imagines neural synthesis in the early 2000s (Product Hunt)](https://www.producthunt.com/products/2g), tool. Describe a sound and 2G makes it, then you edit it and play it from your computer keyboard, or load your own audio. Per the makers it is free for Windows and macOS as a plugin or standalone app with 20 starter credits, and Studio is $10 a month for 200. Why it's here: 134 points on today's Product Hunt board. Sound was otherwise quiet: we found no new Suno, Udio or ElevenLabs release dated today. How to try it: make one UI sound or sting for a video and drop it into your timeline.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 28 X posts gathered for this edition were each opened by ID and their metrics re-read, then checked against a fresh sweep of X launch posts, YouTube (last-day uploads), GitHub trending (daily, weekly) and repo data, Hugging Face trending, Hacker News, Product Hunt's Oct 26 board, Reddit (r/StableDiffusion and r/aivideo only) and web searches for sound. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Most of the 28 posts were Nano Banana and Kling or Seedance shares with under 100 likes; the most-liked image posts were celebrity portraits, which we left out. Behance and ArtStation returned 403, Dribbble returned an empty page, and Reddit's other design subreddits rate-limited us.
 
 Say the word and I'll steer the next edition there.

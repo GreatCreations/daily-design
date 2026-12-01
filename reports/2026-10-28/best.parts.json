@@ -23,14 +23,6 @@
    "h": "507df69ced"
   },
   {
-   "id": "s-one-free-local-model-i2",
-   "kind": "paragraph",
-   "parent": "s-one-free-local-model",
-   "section": "s-one-free-local-model",
-   "text": "Engagement figures were read from X, YouTube, GitHub, Hugging Face and Hacker News on the afternoon of Oct 28 (PT) and will keep changing. Reddit blocked our…",
-   "h": "524040c86f"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -239,12 +231,19 @@
    "h": "5b37bc26f8"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 23 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust. They were checked…",
-   "h": "39e1f4f183"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

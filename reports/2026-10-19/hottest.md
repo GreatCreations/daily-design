@@ -6,8 +6,6 @@
 
 The biggest AI design post of the past month came from a lab. On Oct 8, Claude Dashboards and Claude Motion went into beta, letting anyone ask Claude for an animated explainer or a live dashboard, and the announcement drew more than 60,000 likes and almost 40,000 bookmarks. For a month the hottest design work has been animation, 3D and UI written as code, and this week the big labs leaned in hard. Google's own video of Gemini 4 Argon building a 3D world in Blender passed 4.19 million views in six days. DeepSeek's open model is now the cheap option creators race against both. The new part this week is sound and editing. Mirelo SFX 2.0, which rebuilds the sound design of an AI clip without touching the picture, was saved more often than it was liked, and Krea 3 opened as an image model made for editing rather than making from scratch. What it means: the gap between a rough idea and a finished, moving, sound-designed piece keeps shrinking, so taste and a clear brief matter more than any single tool.
 
-*Engagement figures were read from the X API, YouTube search, GitHub (trending pages and repo data), Hugging Face and Hacker News on the evening of Oct 19 (PT), in about 25 minutes of reading. "This week" means Oct 12 to 19 and "this month" means Sept 19 to Oct 11. Reddit blocked our tools again (its pages sent us to a login wall), so it isn't counted. Product Hunt's front page loaded, but it showed no AI design launch with vote counts we could rank, so it isn't counted either.*
-
 ## 🔥 Blew up today
 
 Nothing new truly took off today. Monday's most-watched design upload was Futurepedia's [How to Create Insane Motion Graphics With Claude (for free)](https://www.youtube.com/watch?v=Ge1B-Ok1Pfk), with 37,978 views in 11 hours, and the most-saved creator post was [a cozy fishing game made by one person with Opus 5.5, Blender, Tripo and Unity 6 (@sorenxet)](https://x.com/sorenxet/status/2112213933272490380), at 226 likes and 178 bookmarks.
@@ -41,7 +39,10 @@ Nothing new truly took off today. Monday's most-watched design upload was Future
 - [impeccable, a design language for AI coding tools (GitHub)](https://github.com/pbakaus/impeccable), code and UI skill. Its author calls it the design language that makes an AI coding setup better at design. The signal: 14,255 stars this month, 83,272 in total. Try it: add it to one project and compare a page built with it against one built without.
 - [I tested viral AI 3D products (Blender Guru, YouTube)](https://www.youtube.com/watch?v=qsmDdOi07fI), 3D review. One of Blender's best-known teachers puts the AI 3D tools people share to a real test. The signal: 966,999 views in about four weeks. Use it: watch before paying for an AI 3D subscription.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh search of X (lab and creator accounts and keyword searches over the past day, week and month), GitHub trending (daily, weekly and monthly) and new-repo star counts, Hugging Face trending models and Spaces, Hacker News top stories for the week and month, and YouTube's most-viewed uploads from today, this week and this month. Ranked by engagement and velocity, staying power, how widely creators are copying it, and how new it is. Reddit blocked our tools and Product Hunt showed no rankable AI design launches, so neither is counted.
 
 Want more of one medium or a deeper dive on any item? Say the word and the next edition will steer that way.

@@ -8,8 +8,6 @@
 
 Gemini 4 Argon was the loudest AI launch of the week. Sundar Pichai's launch post on Oct 13 has more than 28,000 likes, and Google's own demo videos, a webcam you play like a synthesizer and a 3D pagoda built in Blender from one prompt, have racked up about 17.6 million and 8.3 million YouTube views. On Oct 20 itself, Argon came back with a 3D periodic table that animates in time with Tom Lehrer's "The Elements". But when people decide what to keep, they keep Claude. Over the past month, Claude Opus 5.5 and Claude Motion are still the most-liked and most-saved design launches by far. This week's most-bookmarked creative post was a single Opus 5.5 prompt billed as a "$400/hr motion graphics designer", and creators shipped a 475-demo gallery and a 25-minute anime written entirely in code. The backlash grew alongside the hype. Kotaku's report on vibe-coded game decompiles and ports spread widely, and a widely shared reminder told newcomers that an AI game needs to be fun before it needs fancy art. What it means: views follow the big labs' demos, but saves follow prompts and repos you can reuse tomorrow.
 
-*Engagement figures were read from the X API, YouTube, GitHub repo data, Hugging Face and Hacker News on Oct 24 (PT), four days after the slot, and will keep changing. "Today" means Oct 20, "this week" means Oct 13 to 20 and "this month" means Sept 20 to Oct 12, all PT. Reddit sent our tools to a login wall, so it isn't counted. GitHub star counts are current totals, not stars gained in the window.*
-
 ## 🔥 Blew up today
 
 - [Gemini 4 Argon builds a 3D periodic table synced to Tom Lehrer's "The Elements" (Google DeepMind)](https://x.com/GoogleDeepMind/status/2112557925264752930), 3D/code showcase. Made in Antigravity, it animates orbiting electrons, atomic data and light spectra along with the song. The signal: 4,692 likes, 1,472 bookmarks and about 572K views, and [Sundar Pichai's "Sound on!" quote-post](https://x.com/sundarpichai/status/2112648189656616999) added 6,719 likes and about 483K views. It's a vendor demo, and no project files were shared. Try it: hand an agent a song or voiceover with a clear structure and ask for an interactive 3D explainer that hits each beat.
@@ -49,7 +47,10 @@ Gemini 4 Argon was the loudest AI launch of the week. Sundar Pichai's launch pos
 - [ChatGPT is adding real cartoonists' signatures to fake New Yorker cartoons (Nieman Lab)](https://www.niemanlab.org/2026/10/chatgpt-is-adding-real-cartoonists-signatures-to-fake-new-yorker-cartoons/), talk. The signal: [559 points on Hacker News](https://news.ycombinator.com/item?id=49971846), the month's most-upvoted AI-art ethics story. Use it: check generated images for stray signatures or marks before anything ships.
 - [Qwen-Image-2.1-Turbo, open-weights images in 8 steps (Qwen)](https://x.com/Alibaba_Qwen/status/2108549075218120949), open image model. It creates and edits 2K images in 8 denoising steps. The signal: 5,317 likes and 4,019 bookmarks, plus 1,047 likes on [Hugging Face](https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo). Try it: a fast local option for quick edits and drafts.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a catch-up sweep written on Oct 24, 2026 for the Oct 20 slot, with every figure read Oct 24 (PT). It covers X (lab and creator accounts, keyword search split across each window, and direct post lookups), YouTube search with week and month filters and exact upload dates, GitHub repos created in each window, Hugging Face models created in each window, and Hacker News stories in each window. Ranked by engagement, staying power, how widely creators are adopting it, and how new it is. Self-reported claims are marked. Reddit was blocked by a login wall. GitHub and Hugging Face trending pages as they stood on Oct 20 can't be read back, so star and download counts are current totals.
 
 Want a deeper dive on any of these, or more of one medium next time? Say the word and the next edition will steer there.

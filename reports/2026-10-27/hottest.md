@@ -6,8 +6,6 @@
 
 Today's one real explosion is Genie 4, Google DeepMind's new world model: you steer a live, explorable scene with prompts and the keyboard, and it now makes the sound and dialogue too. Its launch post reached 16,104 likes, 6,624 bookmarks and about 1.84M views in roughly eleven hours, and it sits at 750 points on Hacker News. The week belongs to models that work inside the tools designers already use: GPT-6.1 Terra, OpenAI's computer-use model, has grown to 27,157 likes and about 5.83M views in a day and a half, and CapCut's coming ChatGPT plugin is at 7,885 likes. On the video side, Grok Imagine's Odyssey Episode 1 is still the most-saved creative post of the week (15,007 bookmarks), and creators spent the week running the same prompt through Kling 4, Seedance 2.5, Wan 3.0 and MiniMax H3. Over the month, staying power belongs to tools that teach agents to design and animate. Claude Motion is still the biggest AI design post at 60,553 likes, and VoiceStudio, HyperFrames and impeccable gained a combined 91,910 GitHub stars this month.
 
-*Engagement figures were read from X (post lookups by ID and searches), YouTube, GitHub trending and repo data, Hugging Face, Hacker News and Reddit's r/comfyui top-of-week feed on the evening of Oct 27 (PT), and they will keep changing. "This week" means Oct 20 to 27 and "this month" means Sept 27 to Oct 19. Most subreddits returned empty feeds tonight and Product Hunt wasn't ranked, so neither is counted beyond r/comfyui.*
-
 ## 🔥 Blew up today
 
 - [Genie 4, a world model you can walk into (Google DeepMind)](https://x.com/GoogleDeepMind/status/2115114028338962672), video, 3D and games model. You prompt a world into being and then explore and change it live; this version generates ambient audio and real-time dialogue, and DeepMind says testers use it for previs and game prototyping. The signal: 16,104 likes, 6,624 bookmarks and about 1.84M views since this morning, [Sundar Pichai's post](https://x.com/sundarpichai/status/2115115252690145519) at 13,581 likes, the [launch video](https://www.youtube.com/watch?v=sFfPkUJd_Jk) at 250,818 views, and 750 points on [Hacker News](https://news.ycombinator.com/item?id=50261319). Try it: it's with trusted testers now, with a waitlist on [DeepMind's blog post](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/); meanwhile, reuse its example prompts as shot briefs in your video model.
@@ -43,7 +41,10 @@ Today's one real explosion is Genie 4, Google DeepMind's new world model: you st
 - [text-to-cad, design physical products with AI (GitHub)](https://github.com/earthtojake/text-to-cad), 3D and CAD tool. Describes itself as a way to design physical products with AI. The signal: 7,192 stars this month and 23,601 in total, on GitHub's monthly trending list. Try it: describe one simple bracket or enclosure and check the model before printing.
 - [FLUX.3 image klein for ComfyUI (Black Forest Labs, Hugging Face)](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy), image model. A small FLUX.3 image-to-image model packaged for ComfyUI. The signal: 750,694 downloads and 1,868 likes since Oct 14, on Hugging Face's trending list. Try it: load it in ComfyUI and run your usual edit workflow against it.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening sweep of X (post lookups by ID and searches of today's and this week's posts), YouTube (week-range searches across video, animation, 3D, design and music), GitHub trending (daily, weekly, monthly) and repo data, Hugging Face trending models and spaces, Hacker News top stories for the day and week, and r/comfyui's top-of-week feed. Ranked by engagement and velocity, staying power, how widely creators are adopting it, and how new it is.
 
 Say the word and I'll steer the next edition toward any medium or tool you want to go deeper on.

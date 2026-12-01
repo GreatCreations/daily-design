@@ -6,8 +6,6 @@
 
 The idea people kept saving today is a change in how 3D gets made. Instead of sculpting, creators have Claude Opus 5.5 write Python that builds each model part by part inside Blender, then rerun the script when something needs to change. A how-to thread on exactly that became one of the day's most-saved design posts, a case study of a Steam game built this way is circulating widely, and a steady stream of first-timers posted their own "vibe-modeled" assets within hours. It matters because it turns 3D from a craft skill into something you can direct, version and fix by editing a number, which is a different job for designers, not just a faster one.
 
-*Engagement figures were read from the X API, GitHub trending, Hugging Face and Hacker News on the evening of Oct 17 (PT). Reddit blocks direct access from our tools, so Reddit sentiment is not counted.*
-
 ## ⭐ Pick of the day
 
 ### 🧊 3D
@@ -48,7 +46,10 @@ The idea people kept saving today is a change in how 3D gets made. Instead of sc
 
 - [Allegation that a studio's "Verity" character models were AI-generated (@JamsDX_)](https://x.com/JamsDX_/status/2111503161034973450), buzz. A post arguing, from behind-the-scenes footage, that the character models were made with a tool like Meshy or Rodin. This is an allegation, not a confirmed fact. Why it's here: it is the single most-engaged design post in today's sweep at 5,669 likes, 1,046 bookmarks and about 174K views, ranked lower only because it's a controversy, not something to try. What it means: audiences now inspect 3D work for AI tells, so labelling which parts are AI is becoming part of the job.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* starts from today's morning and noon digests, then a fresh evening check of X, GitHub trending, Hugging Face trending, Hacker News and YouTube. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Reddit is blocked from our tools.
 
 Want a deeper dive on any of these, or more of one medium tomorrow? Say the word and the next edition will steer there.

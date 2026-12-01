@@ -6,8 +6,6 @@
 
 This was the week the code-first design fight went three-way. For a month the hottest AI design work has been animation, 3D and UI written as code by Claude Opus 5.5, and the month's most-saved design post is simply a list of the open-source repos that make it work. Then Gemini 4 Argon arrived on Oct 13 and several of its most-shared launch demos were design work: an exploded-view product film built in Blender from a raw CAD file, a 3D-printing CAD studio in Canvas, and a camera you can play like a synth. Four days later DeepSeek-V4.1-Flash-1017 landed as an open model, and within a day creators were racing it against Opus and Argon on the same motion-graphics prompts for a fraction of the cost. On the image side the open models kept coming, and the ComfyUI builds of FLUX 3 Image Klein and MOSS-Image are each past 330,000 downloads. What it means: the skill that matters is giving a model good taste, references and a way to check its own work, because the models themselves are getting cheaper and easier to swap.
 
-*Engagement figures were read from the X API, GitHub trending (weekly and monthly), Hugging Face, Hacker News and YouTube search on the evening of Oct 18 (PT). "This week" means Oct 11 to 18 and "this month" means Sept 18 to Oct 10. Reddit and Product Hunt block direct access from our tools, so they aren't counted.*
-
 ## 🔥 Blew up today
 
 Nothing new truly took off today. Sunday's biggest design posts were follow-ups to this week's launches and stacks, mostly in the low hundreds of likes.
@@ -43,7 +41,10 @@ Nothing new truly took off today. Sunday's biggest design posts were follow-ups 
 - [Tells of a Slop UI (Hacker News)](https://news.ycombinator.com/item?id=49867038), code and UI essay. A [short guide](https://hereticpleb.vercel.app/blog/10-tells-of-slop) to the visual habits that make an interface look machine-made. The signal: 386 points and 244 comments. Use it: turn the list into a short rules file for any coding agent that touches your front end.
 - [MiniMax H3 360 Orbit LoRA (Hugging Face)](https://huggingface.co/pablodawson/MiniMax-H3-360-Orbit-LoRA), video LoRA. A community LoRA that makes MiniMax H3 orbit the camera a full 360 degrees around a subject. The signal: 512 likes and 25,366 downloads in three weeks, one of the top-trending video add-ons on the site. Try it: orbit one product or character still for a turntable shot without building a 3D model.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh search of X (lab and creator accounts and keyword searches over the past day, week and month), GitHub trending (daily, weekly and monthly), Hugging Face trending models and Spaces, Hacker News top stories for the week and month, and YouTube's most-viewed uploads from today, this week and this month. Ranked by engagement and velocity, staying power, how widely creators are copying it, and how new it is. Reddit and Product Hunt block our tools, so they aren't counted.
 
 Want a deeper dive on any of these, or a different mix of mediums next time? Say the word and the next edition will steer there.

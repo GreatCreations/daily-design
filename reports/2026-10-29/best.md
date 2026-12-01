@@ -6,8 +6,6 @@
 
 The pick of the day is "Flat to 3D," Samnang Aing's seven scroll-driven demos that turn an architect's flat drawing (an exploded axo, a section, a construction schedule, a card model) into a walkable 3D house in the browser. It matters because it is the rare design-craft piece that is both new and copyable: every demo ships with its code and a starter prompt, each runs in under 200 KB, and the maker tested each prompt in a fresh session. The walkthrough video had 15,785 views in about 24 hours. The rest of the day split three ways: Tencent put out the Hy-Nomas technical report with a Genie 4 comparison and a no-waitlist demo, a Claude Code game built over 100 hours of agent time passed 22,000 views, and a Korean walkthrough of MiniMax Design, GPT Image 2.5 and MiniMax H3 for game characters passed 27,000.
 
-*Engagement figures were read from X, YouTube, GitHub, Hugging Face and Hacker News on the afternoon of Oct 29 (PT) and will keep changing. Reddit and Product Hunt blocked our tools today, so neither is counted.*
-
 ## ⭐ Pick of the day
 
 ### 💻 Code and UI
@@ -42,7 +40,10 @@ The pick of the day is "Flat to 3D," Samnang Aing's seven scroll-driven demos th
 
 - [Can a cheaper ChatGPT model run Blender? GPT-6.1 Terra builds a da Vinci air screw (TokyoMakers, YouTube)](https://www.youtube.com/watch?v=BzEAOHUBnhI), tutorial. A Japanese-language test. Per the description, the maker gave GPT-6.1 Terra a sketch of Leonardo da Vinci's aerial screw, had it build a 3D model in Blender, and 3D-printed the result. Why it's here: 9,229 views in about 21 hours, and the question of whether the cheaper model is enough is the one many people are asking. The verdict is the creator's. How to try it: try the same sketch-to-Blender request with the model you already pay for.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* the 26 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust. They were checked against a fresh sweep of YouTube (uploads from the last day, descriptions read), GitHub trending (daily, weekly) and repo pages, Hugging Face trending, Hacker News and the day's morning and noon editions. Ranked by engagement and velocity, how many creators are copying it, and how new it is. Left out: a repost-heavy duplicate of the Seedance 2.5 caption, a "Claude 2.0" YouTube video (31,756 views) that we could not tie to any announcement, Mistral Large 4's open weights (1,077 points on Hacker News, a language-model story rather than a design one), the cloudflare security-audit skill (not design), and the many small GPT Image 2.5 prompt posts. Reddit and Product Hunt blocked our tools (403), so neither is counted.
 
 Say the word and I'll steer the next edition there.

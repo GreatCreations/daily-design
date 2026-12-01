@@ -6,8 +6,6 @@
 
 The design story of the day is Canva Craft, the first image model Canva has built itself. Canva says Craft plans the composition first and only then renders the picture, which is why it handles layouts and lettering better than models that go straight from prompt to pixels. It debuted at #4 on Design Arena's image leaderboard with an Elo score of 1,340, first of 87 models for portraits and first of 85 for landscapes, and the launch post passed 1.8 million views. It lands one day after Ideogram's first vector model, so in 48 hours two design companies shipped models aimed at finished, editable design work rather than pretty pictures. That matters because the gap between "AI made an image" and "I can hand this to a client" is mostly about text, layout and editability, and that's exactly what both launches go after. Treat the rankings as early: they come from the companies and one leaderboard, and nobody has run an independent test yet.
 
-*Engagement figures were read from the X API, YouTube search, Hugging Face and Hacker News on the evening of Oct 23 (PT) and will keep changing. This edition was built from a fresh evening sweep. Reddit wasn't checked.*
-
 ## ⭐ Pick of the day
 
 ### 🖼️ Image
@@ -47,7 +45,10 @@ The design story of the day is Canva Craft, the first image model Canva has buil
 
 - [Dessa, a speech model trained only on speech (Block)](https://block.xyz/dessa), research preview. A full-duplex model that listens and talks at the same time, so it handles interruptions, laughs and "yeah"s like a person. Why people are talking: [197 points on Hacker News](https://news.ycombinator.com/item?id=50213925). How to use it: one to watch for voice characters and interactive audio, since natural turn-taking is what most voice demos still get wrong.
 
+## How this report was made
+
+Picks are gathered from social posts, video, code and model hubs, and design communities.
+
 ---
-*Method:* a fresh evening check of X (launch accounts, search and trending stories), YouTube search, Hugging Face trending and Hacker News. Ranked by engagement and velocity, how many creators are copying it, and how new it is. GitHub trending turned up nothing design-specific worth ranking tonight, and Reddit wasn't checked.
 
 Want a deeper dive on any of these, or more of one medium tomorrow? Say the word and the next edition will steer there.

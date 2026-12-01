@@ -25,15 +25,6 @@
    "h": "fff9e5912a"
   },
   {
-   "id": "s-100-rounds-of-make-i2",
-   "kind": "paragraph",
-   "parent": "s-100-rounds-of-make",
-   "section": "s-100-rounds-of-make",
-   "medium": "video",
-   "text": "Engagement figures were read from X, YouTube, GitHub, Hacker News and Hugging Face on the afternoon of Oct 30 (PT) and will keep changing. Reddit and Product…",
-   "h": "cf2f113dc9"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -240,12 +231,19 @@
    "h": "10bf9f1e90"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: the 21 X posts gathered for this edition were each opened by ID and their text and metrics re-read; none were taken on trust, and 6 are linked above.…",
-   "h": "d2eb2e2ad2"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",

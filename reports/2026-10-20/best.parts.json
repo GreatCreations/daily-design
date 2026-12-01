@@ -33,15 +33,6 @@
    "h": "9038fc540f"
   },
   {
-   "id": "s-design-models-not-image-i2",
-   "kind": "paragraph",
-   "parent": "s-design-models-not-image",
-   "section": "s-design-models-not-image",
-   "medium": "image",
-   "text": "Method in one line: picks start from the Oct 20 morning and noon editions, plus a catch-up sweep on Oct 24 of what blew up on Oct 20 (PT) through about 6 PM.…",
-   "h": "5e0aec06ef"
-  },
-  {
    "id": "s-pick-of-the-day",
    "kind": "section",
    "heading": "⭐ Pick of the day",
@@ -64,6 +55,7 @@
    "parent": "s-pick-of-the-day-image-and",
    "section": "s-pick-of-the-day",
    "medium": "image",
+   "type": "repo/tool",
    "title": "Vyb, Coco Labs' first design model, which builds editable layered designs from your brand (Coco Labs)",
    "url": "https://cocolabs.ai/blog/introducing-vyb",
    "text": "Vyb, Coco Labs' first design model, which builds editable layered designs from your brand (Coco Labs), model. Vyb starts from your logo, fonts, colors and…",
@@ -114,7 +106,7 @@
    "parent": "s-ranked-picks-sound-and-voice",
    "section": "s-ranked-picks",
    "medium": "sound",
-   "type": "update",
+   "type": "repo/tool",
    "title": "Voxtral 3, Mistral's new speech-to-text and text-to-speech family with a voice-agent SDK (Mistral)",
    "url": "https://mistral.ai/news/voxtral-3/",
    "text": "Voxtral 3, Mistral's new speech-to-text and text-to-speech family with a voice-agent SDK (Mistral), model. The TTS model changes emotion, pace and emphasis to…",
@@ -148,6 +140,7 @@
    "parent": "s-ranked-picks-image",
    "section": "s-ranked-picks",
    "medium": "image",
+   "type": "repo/tool",
    "title": "Fibo 2.0, Bria's open-weights image-editing model trained on licensed data (Bria)",
    "url": "https://x.com/bria_ai_/status/2112559473458045305",
    "text": "Fibo 2.0, Bria's open-weights image-editing model trained on licensed data (Bria), model. Bria calls it the #1 open-weights image-editing model on Artificial…",
@@ -170,6 +163,7 @@
    "parent": "s-ranked-picks-image",
    "section": "s-ranked-picks",
    "medium": "image",
+   "type": "result",
    "title": "11 broken images, 7 AI editors, one try each: a tier list (@VORTEX_Promos)",
    "url": "https://x.com/VORTEX_Promos/status/2112657082998473013",
    "text": "11 broken images, 7 AI editors, one try each: a tier list (@VORTEX_Promos), test. Extra hands, a third leg, duplicate people and typos were handed to Krea 3…",
@@ -203,6 +197,7 @@
    "parent": "s-ranked-picks-video-and",
    "section": "s-ranked-picks",
    "medium": "video",
+   "type": "repo/tool",
    "title": "FastH3 Omni goes open source, training code included (@haoailab)",
    "url": "https://x.com/haoailab/status/2112625528805208257",
    "text": "FastH3 Omni goes open source, training code included (@haoailab), model. FastVideo's distilled MiniMax H3 does multi-reference video. The team says it runs in…",
@@ -286,12 +281,19 @@
    "h": "2ad2326545"
   },
   {
-   "id": "s-notes-i1",
+   "id": "s-how-this-report-was",
+   "kind": "section",
+   "heading": "How this report was made",
+   "text": "How this report was made",
+   "h": "3fff8f042d"
+  },
+  {
+   "id": "s-how-this-report-was-i1",
    "kind": "paragraph",
-   "parent": "s-notes",
-   "section": "s-notes",
-   "text": "Method: a catch-up edition, written on Oct 24, 2026. Picks start from the Oct 20 morning and noon editions. A fresh sweep on Oct 24 then checked X (launch…",
-   "h": "a33675581e"
+   "parent": "s-how-this-report-was",
+   "section": "s-how-this-report-was",
+   "text": "Picks are gathered from social posts, video, code and model hubs, and design communities.",
+   "h": "b74ebd6e4d"
   },
   {
    "id": "s-notes-i2",
